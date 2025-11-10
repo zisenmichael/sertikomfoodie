@@ -1,0 +1,8 @@
+- [x] Update hero background image to makananmenu1.jpg
+- [x] Update pay section image to makananmenu2.jpg
+- [x] Update first menu grid image to makananmenu1.jpg
+- [x] Update second menu grid image to makananmenu2.jpg
+- [x] Update third menu grid image to makananmenu3.jpg
+- [x] Update fourth menu grid image to makananmenu4.jpg
+- [x] Update fifth menu grid image to makananmenu5.jpg
+- [x] Update sixth menu grid image to makananmenu6.jpg
